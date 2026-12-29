@@ -1,0 +1,23 @@
+modLoader = "javafml"
+loaderVersion = "*"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "upgrader"
+version = "1.2.1"
+displayName = "Upgrader"
+authors = "EXEcheINZ"
+description = "Gambling-style item upgrader: risk an item for a shot at a better one."
+
+[[mixins]]
+config = "upgrader-common.mixins.json"
+
+[[mixins]]
+config = "upgrader-forge.mixins.json"
+
+[[dependencies."upgrader"]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"

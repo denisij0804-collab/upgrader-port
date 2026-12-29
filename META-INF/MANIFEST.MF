@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Stonecutter-Plugin-Version: 0.9.8
+Stonecutter-Gradle-Version: 9.7.1
+Stonecutter-Node-Project: 1.20.1
+Stonecutter-Node-Version: 1.20.1
+MixinConfigs: upgrader-common.mixins.json,upgrader-forge.mixins.json
+
